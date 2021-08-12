@@ -1,1 +1,7 @@
-[Installation](Installation)
+**Manual**
+* [Installation](Installation)
+
+----
+
+**Development**
+* [Contribute](Development)
