@@ -6,7 +6,7 @@ Both methods [`checkVisualDifferences()`](checkVisualDifferences) and [`getVisua
 
 Percentage of pixels that are allowed to differ between both images.
 
-Default is `0`
+Default is the [global `tolerance`](Helper-Configuration#tolerance), which is `0` by default
 
 ### `compareWith`
 
@@ -24,7 +24,7 @@ Default is empty.
 
 Only used, when element is not set. Only pixels inside this box are compared.
 
-Tip: Dimensions are automatically retrained inside the image - if your ignore-box is wider or taller than the image, the box is internally resized to match your image. For example, it's possible to set the `width` to something really big to ensure the entire image-width is covered.
+> Tip: Dimensions are automatically retrained inside the image - if your ignore-box is wider or taller than the image, the box is internally resized to match your image. For example, it's possible to set the `width` to something really big to ensure the entire image-width is covered.
 
 ```js
 // Compare a 800x600 area with an offset 
@@ -66,13 +66,13 @@ ignore = {
 
 ### `args`
 
-Arguments that are passed to the pixelmatch library. All args are optional, you only need to overwrite only the options which you want to customize.
+Arguments that are passed to the pixelmatch library. All values in `args` are optional, you only need to overwrite the options which you want to customize.
 
 All options that are currently supported by [pixelmatch](https://github.com/mapbox/pixelmatch#api):
 
 ```js
 args = {
-    threshold: 0.1,
+    threshold: 0.05,
     alpha: 0.5,
     includeAA: false,
     aaColor: [255, 255, 0],
@@ -84,31 +84,45 @@ args = {
 
 #### `args.threshold` 
 
-(float) - Matching threshold, ranges from 0 to 1. Smaller values make the comparison more sensitive. 0.1 by default.
+(float) - Matching threshold, ranges from 0 to 1. Smaller values make the comparison more sensitive. 
+
+Defaults to the [global `threshold`](Helper-Configuration#threshold), which is `0.1` by default.
 
 #### `args.alpha` 
 
-(float) - Blending factor of unchanged pixels in the diff output. Ranges from 0 for pure white to 1 for original brightness. 0.1 by default.
+(float) - Blending factor of unchanged pixels in the diff output. Ranges from 0 for pure white to 1 for original brightness. 
+
+Default is `0.5`.
 
 #### `args.includeAA` 
 
-(boolean) - If true, disables detecting and ignoring anti-aliased pixels. false by default.
+(boolean) - If true, disables detecting and ignoring anti-aliased pixels. 
+
+Default is `false`.
 
 #### `args.aaColor` 
 
-(RGB-array) - The color of anti-aliased pixels in the diff output in [R, G, B] format. [255, 255, 0] by default.
+(RGB-array) - The color of anti-aliased pixels in the diff output in [R, G, B] format. 
+
+Default is `[255, 255, 0]`.
 
 #### `args.diffColor` 
 
-(RGB-array) - The color of differing pixels in the diff output in [R, G, B] format. [255, 0, 0] by default.
+(RGB-array) - The color of differing pixels in the diff output in [R, G, B] format. 
+
+Default is `[255, 0, 0]`.
 
 #### `args.diffColorAlt` 
 
-(RGB-array) - An alternative color to use for dark on light differences to differentiate between "added" and "removed" parts. If not provided, all differing pixels use the color specified by diffColor. null by default.
+(RGB-array) - An alternative color to use for dark on light differences to differentiate between "added" and "removed" parts. If not provided, all differing pixels use the color specified by `diffColor`. 
+
+Default is `null`.
 
 #### `args.diffMask` 
 
 (boolean) - Draw the diff over a transparent background (a mask), rather than over the original image. Will not draw anti-aliased pixels (if detected).
+
+Default is `false`
 
 ### `dumpIntermediateImage`
 
@@ -118,7 +132,7 @@ This is useful for debugging your tests, but not recommended for production usag
 
 Intermediate images are always saved to the output directory, and are named `<image>.expected.png` and `<image>.actual.png` 
 
-Defaults to `false`
+Defaults to the [global `dumpIntermediateImage`](Helper-Configuration#dumpintermediateimage) flag, which is `false` by default.
 
 ## Defaults
 
