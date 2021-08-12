@@ -2,7 +2,7 @@ Both methods `checkVisualDifferences()` and `getVisualDifferences()` return a Pr
 
 ### `match` 
 
-(boolean) - Whether the differences are within the allowed tolerance level.
+(boolean) - Whether the differences are within the allowed [tolerance](Comparison-Options#tolerance) level.
 
 ### `diffImage` 
 
@@ -18,7 +18,7 @@ Both methods `checkVisualDifferences()` and `getVisualDifferences()` return a Pr
 
 ### `relevantPixels`
 
-(int) - Absolute count of pixels, that are not ignored and inside the bounds-area.
+(int) - Absolute count of pixels, that are not [ignored](Comparison-Options#ignore) and inside the [bounds](Comparison-Options#bounds)-area.
 
 ### `difference`
 
