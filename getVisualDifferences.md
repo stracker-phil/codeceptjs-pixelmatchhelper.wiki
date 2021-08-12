@@ -39,3 +39,7 @@ if (res.match) {
     I.say(`Too different. Difference is ${res.difference}% - review ${res.diffImage} for details!`);
 }
 ```
+
+----
+
+[← Method: checkVisualDifferences()](checkVisualDifferences) | [Method: takeScreenshot() →](takeScreenshot)
