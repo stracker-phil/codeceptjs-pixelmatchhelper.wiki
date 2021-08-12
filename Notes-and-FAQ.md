@@ -14,3 +14,7 @@ We've even seen differences between images taken by the same test setup by only 
 * [`threshold`](Comparison-Options#argsthreshold) is used by the pixelmatch library to determine, which pixels are actually different. By raising the threshold, you will get a lower count of different pixels. Threshold inspects the color-difference between two pixels to determine if they are different.
 
 If tests are too sensitive, you can either increase `tolerance` (to allow a higher number of different pixels), or increase the `threshold` (to reduce the number of different pixels).
+
+----
+
+[← Samples](Samples) | [Contribute →](Contribution)
