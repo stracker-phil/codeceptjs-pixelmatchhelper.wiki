@@ -134,6 +134,23 @@ Intermediate images are always saved to the output directory, and are named `<im
 
 Defaults to the [global `dumpIntermediateImage`](Helper-Configuration#dumpintermediateimage) flag, which is `false` by default.
 
+
+### `captureActual`
+
+Whether to capture a new screenshot and use it as actual image, instead of loading the image from the `dirActual` folder. This happens _before the image comparison_.
+
+The new screenshot is saved to the `dirActual` folder before comparison, and will replace an existing file with the same name!
+
+Defaults to the [global `captureActual`](Helper-Configuration#captureActual) flag, which is `false` by default.
+
+### `captureExpected`
+
+Whether to update the expected base image with a current screenshot _before starting the comparison_.
+
+The new screenshot is saved to the `dirExpected` folder, and will replace an existing file with the same name!
+
+Defaults to the [global `captureExpected`](Helper-Configuration#captureExpected) flag, which is `false` by default.
+
 ## Defaults
 
 The full list of all available options with their defaults:
@@ -174,7 +191,13 @@ options = {
     },
 
     // Whether to dump intermediate images before comparing them.
-    dumpIntermediateImage: false
+    dumpIntermediateImage: false,
+
+    // Whether to take a screenshot for the actual image before comparison.
+    captureActual: false,
+
+    // Whether to take a screenshot for the expected image before comparison.
+    captureExpected: false
 }
 ```
 
