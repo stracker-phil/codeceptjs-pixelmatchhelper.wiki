@@ -36,3 +36,7 @@ await I.checkVisualDifferences("screenshot.png");
 // and returns the result instead of failing the test.
 const result = await I.getVisualDifferences("screenshot.png");
 ```
+
+----
+
+[← Overview](Home) | [Configuration →](Helper-Configuration)
