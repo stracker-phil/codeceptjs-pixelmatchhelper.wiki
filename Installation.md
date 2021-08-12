@@ -1,5 +1,3 @@
-# Installation
-
 Note: This helper requires [CodeceptJS](https://codecept.io/) to work
 
 **npm**
