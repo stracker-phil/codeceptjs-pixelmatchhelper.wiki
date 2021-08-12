@@ -1,5 +1,3 @@
-# Helper configuration
-
 The only required option is the `require` value, which is always `"codeceptjs-pixelmatchhelper"`. The other configuration values are optional. Here is a full list of supported items:
 
 ```js
