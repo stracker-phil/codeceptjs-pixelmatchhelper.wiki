@@ -18,18 +18,13 @@ Name of an existing image. The `.png` extension is optional. An image with that 
 
 Optional. Custom comparison options for this check. If no options are defined, the defaults from the [helper configuration](Helper-Configuarion) are used.
 
-Here is a [list of all options](Method-Options).
+→ [Comparison Options](Comparison-Options).
 
 ## Returns
 
-Always returns a Promise that resolves to the comparison results. The results object contains the following attributes:
+Always returns a Promise that resolves to the comparison results. 
 
-* `match` (boolean) - Whether the differences are within the allowed tolerance level.
-* `diffImage` (string) - Filename of the diff-file.
-* `diffPixels` (int) - Absolute count of different pixels.
-* `totalPixels` (int) - Absolute count of all pixels inside the image.
-* `relevantPixels` (int) - Absolute count of pixels, that are not ignored and inside the bounds-area.
-* `difference` (float) - Relative difference between both images. The percentage is calculated from the `diffPixels` and `relevantPixels` values.
+→ [Comparison Results](Comparison-Results)
 
 ## Samples
 
