@@ -37,3 +37,7 @@ git push -u origin master                    # Push commit to your GitHub accoun
 ```
 
 Then open your forked repo on github.com, navigate to the "Pull Requests" tab (in the top-left area) and create a new Pull Request.
+
+----
+
+[← Notes and FAQ](Notes-and-FAQ) | [Overview →](Home)
