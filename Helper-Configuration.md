@@ -43,7 +43,9 @@ Defaults to `"Diff_"`
 
 ### `tolerance`
 
-The default tolerance for all comparisons. This value can always be overwritten for a single comparison using the `options` object (see below). The tolerance can be a float value between 0 and 100.
+> This is a default value that can be overwritten for a single comparison using the [comparison options](Comparison-Options).
+
+The default tolerance for all comparisons. The tolerance can be a float value between 0 and 100.
 
 Defaults to `0`
 
@@ -76,13 +78,13 @@ Default is `false`
 
 ### `captureExpected`
 
+> This is a default value that can be overwritten for a single comparison using the [comparison options](Comparison-Options).
+
 Whether to update the expected base image with a current screenshot _before starting the comparison_.
 
 The new screenshot is saved to the `dirExpected` folder, and will replace an existing file with the same name!
 
 Default is `false`
-
-
 
 ----
 
