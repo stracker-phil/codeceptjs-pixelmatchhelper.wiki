@@ -4,7 +4,9 @@ checkVisualDifferences(imageName[, options])
 
 Compares the specified current image with an expected base image. If both images match, the test passes. If there are (too many) differences, the test fails.
 
-> For the test, there must be an image with the specified name inside the `dirActual` folder (usually `output/`) and `dirExpected` folder (usually `screenshots/base/`). Both images can be generated using the [`takeScreenshot()`](#takescreenshotimagename-which-element) method.
+For the test, there must be an image with the specified name inside the `dirActual` folder (usually `output/`) and `dirExpected` folder (usually `screenshots/base/`). Both images can be generated using the [`takeScreenshot()`](#takescreenshotimagename-which-element) method.
+
+> Tip: The method signature and comparison behavior is identical to [`getVisualDifferences`](getVisualDifferences)
 
 ## Parameters
 
