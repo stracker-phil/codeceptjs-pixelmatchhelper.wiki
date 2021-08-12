@@ -70,6 +70,7 @@ Defaults to `false`
 ### `captureActual`
 
 > This is a default value that can be overwritten for a single comparison using the [comparison options](Comparison-Options).
+
 Whether to capture a new screenshot and use it as actual image, instead of loading the image from the `dirActual` folder. This happens _before the image comparison_.
 
 The new screenshot is saved to the `dirActual` folder before comparison, and will replace an existing file with the same name!
