@@ -37,3 +37,7 @@ I.say(`Dashboard looks good!`);
 await I.checkVisualDifferences("dashboard");
 I.say(`Dashboard looks good!`);
 ```
+
+----
+
+[← Configuration](Helper-Configuration) | [Method: getVisualDifferences() →](getVisualDifferences)
