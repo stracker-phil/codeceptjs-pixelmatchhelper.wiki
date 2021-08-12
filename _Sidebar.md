@@ -1,6 +1,6 @@
 **Manual**
 * [Installation](Installation)
-* [Configuration](Helper Configuration)
+* [Configuration](Helper-Configuration)
 
 **Development**
 * [Contribute](Development)
