@@ -5,8 +5,8 @@
 * [Configuration](Helper-Configuration)
 
 **Methods**
-* [checkVisualDifference()](checkVisualDifference)
-* [getVisualDifference()](getVisualDifference)
+* [checkVisualDifferences()](checkVisualDifferences)
+* [getVisualDifferences()](getVisualDifferences)
 * [takeScreenshot()](takeScreenshot)
 
 **Data Structures**
