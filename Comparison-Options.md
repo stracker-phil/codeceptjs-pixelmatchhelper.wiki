@@ -177,3 +177,7 @@ options = {
     dumpIntermediateImage: false
 }
 ```
+
+----
+
+[← Method: takeScreenshot()](takeScreenshot) | [Comparison Results →](Comparison-Results)
