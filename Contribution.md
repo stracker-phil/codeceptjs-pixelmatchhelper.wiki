@@ -1,5 +1,3 @@
-# Development and Contribution
-
 In case you want to help me maintain this package, you can contribute by sending a pull request via GitHub. This page should help you with that.
 
 ## 1. Fork this repo
