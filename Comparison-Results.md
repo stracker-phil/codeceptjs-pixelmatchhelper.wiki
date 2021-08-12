@@ -36,3 +36,7 @@ console.log('Total Pixels: ', res.totalPixels);
 console.log('Relevant Pixels: ', res.relevantPixels);
 console.log('Difference: ', res.difference);
 ```
+
+----
+
+[← Comparison Options](Comparison-Options) | [Samples →](Samples)
