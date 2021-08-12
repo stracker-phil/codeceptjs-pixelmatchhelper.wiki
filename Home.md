@@ -8,4 +8,4 @@ Two screenshots are compared for differences, using a custom tolerance. When bot
 
 ----
 
-Next: [Installation](Installation)
+[Installation →](Installation)
