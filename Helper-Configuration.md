@@ -58,3 +58,7 @@ Whether to save the intermediate images to the global output folder, after apply
 This is useful for debugging your tests, but not recommended for production usage.
 
 Defaults to `false`
+
+----
+
+[← Installation](Installation) | [Method: checkVisualDifferences() →](checkVisualDifferences)
