@@ -39,3 +39,7 @@ Scenario('Visual Test', async () => {
     await I.checkVisualDifferences('google-page', options);
 })
 ```
+
+----
+
+[← Comparison Results](Comparison-Results) | [Notes and FAQ →](Notes-and-FAQ)
