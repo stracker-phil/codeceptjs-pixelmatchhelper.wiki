@@ -4,7 +4,7 @@ getVisualDifferences(imageName[, options])
 
 Compares the specified current image with an expected base image. Returns a Promise that resolves to an object with comparison results, but does not run any assertions. This method can be used, if you want to only inspect the differences between images.
 
-For the test, there must be an image with the specified name inside the `dirActual` folder (usually `output/`) and `dirExpected` folder (usually `screenshots/base/`). Both images can be generated using the [`takeScreenshot()`](#takescreenshotimagename-which-element) method.
+For the test, there must be an image with the specified name inside the `dirActual` folder (usually `output/`) and `dirExpected` folder (usually `screenshots/base/`). Both images can be generated using the [`takeScreenshot()`](takeScreenshot) method.
 
 > Tip: The method signature and comparison behavior is identical to [`checkVisualDifferences`](checkVisualDifferences)
 
