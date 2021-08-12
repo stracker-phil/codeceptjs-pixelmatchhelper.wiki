@@ -10,7 +10,9 @@ helpers: {
         diffPrefix:   "Diff_",                        // Optional.
         tolerance:    2.5,                            // Optional.
         threshold:    0.05,                           // Optional.
-        dumpIntermediateImage: true                   // Optional.
+        dumpIntermediateImage: true,                  // Optional.
+        captureActual: true,                          // Optional.
+        captureExpected: true                         // Optional.
     }
 }
 ```
@@ -47,17 +49,40 @@ Defaults to `0`
 
 ### `threshold`
 
-The default threshold for all comparisons. This value can always be overwritten for a single comparison using the `options` object (see below). The tolerance can be a float value between 0 and 1.
+> This is a default value that can be overwritten for a single comparison using the [comparison options](Comparison-Options).
+
+The default threshold for all comparisons. The tolerance can be a float value between 0 and 1.
 
 Defaults to `0.1`
 
 ### `dumpIntermediateImage`
 
-Whether to save the intermediate images to the global output folder, after applying the bounds and ignore-boxes. This value can always be overwritten for a single comparison using the `options` object (see below).
+> This is a default value that can be overwritten for a single comparison using the [comparison options](Comparison-Options).
+
+Whether to save the intermediate images to the global output folder, after applying the bounds and ignore-boxes.
 	
 This is useful for debugging your tests, but not recommended for production usage.
 
 Defaults to `false`
+
+### `captureActual`
+
+> This is a default value that can be overwritten for a single comparison using the [comparison options](Comparison-Options).
+Whether to capture a new screenshot and use it as actual image, instead of loading the image from the `dirActual` folder. This happens _before the image comparison_.
+
+The new screenshot is saved to the `dirActual` folder before comparison, and will replace an existing file with the same name!
+
+Default is `false`
+
+### `captureExpected`
+
+Whether to update the expected base image with a current screenshot _before starting the comparison_.
+
+The new screenshot is saved to the `dirExpected` folder, and will replace an existing file with the same name!
+
+Default is `false`
+
+
 
 ----
 
