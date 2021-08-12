@@ -1,4 +1,4 @@
-Both methods `checkVisualDifferences()` and `getVisualDifferences()` accept an object that specifies custom comparison options. The following options are available:
+Both methods [`checkVisualDifferences()`](checkVisualDifferences) and [`getVisualDifferences()`](getVisualDifferences) accept an object that specifies custom comparison options. The following options are available:
 
 ## Details
 
