@@ -37,3 +37,7 @@ await I.takeScreenshot("dashboard", "expected");
 // save it as output/dashboard-menu.png.
 await I.takeScreenshot("dashboard-menu.png", "", "#menu");
 ```
+
+----
+
+[← Method: getVisualDifferences()](getVisualDifferences) | [Comparison Options →](Comparison-Options)
