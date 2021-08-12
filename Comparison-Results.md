@@ -1,4 +1,4 @@
-Both methods `checkVisualDifferences()` and `getVisualDifferences()` return a Promise that resolves to the following "comparison results" object:
+Both methods [`checkVisualDifferences()`](checkVisualDifferences) and [`getVisualDifferences()`](getVisualDifferences) return a Promise that resolves to the following "comparison results" object:
 
 ### `match` 
 
