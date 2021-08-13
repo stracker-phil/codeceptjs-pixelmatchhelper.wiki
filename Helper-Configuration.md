@@ -27,11 +27,13 @@ Defaults to `"./tests/screenshots/base/"`
 
 Folder that receives the diff-images for all comparison where the matching fails. The diff-folder is an output folder; any files in this folder can potentially be overwritten. Only failed tests generate a diff-image.
 
+You can globally disable generation of Diff-images by setting `dirDiff` to `false`.
+
 Defaults to `"./tests/screenshots/diff/"`
 
 ### `dirActual`
 
-Folder that holds the actual screenshots that should be tested against an expected base images. The actual screenshot are usually generated fresh for every test.
+Folder that holds the actual screenshots that should be tested against an expected base images. The actual screenshots are usually generated fresh for every test.
 
 Defaults to `global.output_dir`
 
