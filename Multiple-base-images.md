@@ -40,3 +40,7 @@ await I.checkVisualDifferences('google-home', {captureActual: true});
 * All base image variations must come in the same dimensions as the actual screenshot
 
 * Currently, you need to manually rename the base images to include the `~<ID>` part. The `takeScreenshot()` method can only create an image without the variation-part in the filename.
+
+----
+
+[← Using Folders](Folders) | [Notes and FAQ →](Notes-and-FAQ)
