@@ -75,7 +75,9 @@ Whether to capture a new screenshot and use it as actual image, instead of loadi
 
 The new screenshot is saved to the `dirActual` folder before comparison, and will replace an existing file with the same name!
 
-Default is `false`
+Possible values: `true` will always capture the screenshot, `false` never captures the screenshot, `"missing"` captures the screenshot if the image file does not exist.
+
+Default is `"missing"`
 
 ### `captureExpected`
 
@@ -85,7 +87,9 @@ Whether to update the expected base image with a current screenshot _before star
 
 The new screenshot is saved to the `dirExpected` folder, and will replace an existing file with the same name!
 
-Default is `false`
+Possible values: `true` will always capture the screenshot, `false` never captures the screenshot, `"missing"` captures the screenshot if the image file does not exist.
+
+Default is `"missing"`
 
 ----
 
