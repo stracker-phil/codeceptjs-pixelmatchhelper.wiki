@@ -75,7 +75,7 @@ args = {
     threshold: 0.05,
     alpha: 0.5,
     includeAA: false,
-    aaColor: [255, 255, 0],
+    aaColor: [128, 128, 128],
     diffColor: [255, 0, 0],
     diffColorAlt: null,
     diffMask: false
@@ -104,7 +104,7 @@ Default is `false`.
 
 (RGB-array) - The color of anti-aliased pixels in the diff output in [R, G, B] format. 
 
-Default is `[255, 255, 0]`.
+Default is `[128, 128, 128]`.
 
 #### `args.diffColor` 
 
