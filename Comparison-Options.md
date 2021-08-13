@@ -134,14 +134,15 @@ Intermediate images are always saved to the output directory, and are named `<im
 
 Defaults to the [global `dumpIntermediateImage`](Helper-Configuration#dumpintermediateimage) flag, which is `false` by default.
 
-
 ### `captureActual`
 
 Whether to capture a new screenshot and use it as actual image, instead of loading the image from the `dirActual` folder. This happens _before the image comparison_.
 
 The new screenshot is saved to the `dirActual` folder before comparison, and will replace an existing file with the same name!
 
-Defaults to the [global `captureActual`](Helper-Configuration#captureActual) flag, which is `false` by default.
+Possible values: `true` will always capture the screenshot, `false` never captures the screenshot, `"missing"` captures the screenshot if the image file does not exist.
+
+Defaults to the [global `captureActual`](Helper-Configuration#captureActual) flag, which is `"missing"` by default.
 
 ### `captureExpected`
 
@@ -149,7 +150,9 @@ Whether to update the expected base image with a current screenshot _before star
 
 The new screenshot is saved to the `dirExpected` folder, and will replace an existing file with the same name!
 
-Defaults to the [global `captureExpected`](Helper-Configuration#captureExpected) flag, which is `false` by default.
+Possible values: `true` will always capture the screenshot, `false` never captures the screenshot, `"missing"` captures the screenshot if the image file does not exist.
+
+Defaults to the [global `captureExpected`](Helper-Configuration#captureExpected) flag, which is `"missing"` by default.
 
 ## Defaults
 
