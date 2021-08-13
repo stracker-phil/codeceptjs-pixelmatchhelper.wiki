@@ -15,6 +15,8 @@
 
 **Appendix**
 * [Samples](Samples)
+* [Using Folders](Folders)
+* [Multiple base images](Multiple-base-images)
 * [Notes and FAQ](Notes-and-FAQ)
 
 **Development**
