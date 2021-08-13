@@ -42,4 +42,4 @@ Scenario('Visual Test', async () => {
 
 ----
 
-[← Comparison Results](Comparison-Results) | [Notes and FAQ →](Notes-and-FAQ)
+[← Comparison Results](Comparison-Results) | [Using Folders →](Folders)
