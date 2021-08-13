@@ -28,3 +28,7 @@ async testFreeLayout(element, id, breakpoint) {
     await I.checkVisualDifferences(`free/${element}/layout-${id}-gallery-${breakpoint}.png`);
 }
 ```
+
+----
+
+[← Samples](Samples) | [Multiple base images →](Multiple-base-images)
