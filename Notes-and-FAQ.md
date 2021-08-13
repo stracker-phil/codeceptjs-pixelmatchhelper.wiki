@@ -17,4 +17,4 @@ If tests are too sensitive, you can either increase `tolerance` (to allow a high
 
 ----
 
-[← Samples](Samples) | [Contribute →](Contribution)
+[← Multiple base images](Multiple-base-images) | [Contribute →](Contribution)
