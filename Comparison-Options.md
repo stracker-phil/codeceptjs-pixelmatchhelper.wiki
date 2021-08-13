@@ -197,10 +197,10 @@ options = {
     dumpIntermediateImage: false,
 
     // Whether to take a screenshot for the actual image before comparison.
-    captureActual: false,
+    captureActual: "missing",
 
     // Whether to take a screenshot for the expected image before comparison.
-    captureExpected: false
+    captureExpected: "missing"
 }
 ```
 
